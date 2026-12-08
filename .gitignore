@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated artifacts (models are versioned separately if desired;
+# by default we keep models/ tracked so the app works out-of-the-box,
+# but scan history and generated reports are user/session-specific)
+reports/scan_history.json
+reports/*.pdf
+screenshots/*.png
+!screenshots/.gitkeep
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+/tmp/

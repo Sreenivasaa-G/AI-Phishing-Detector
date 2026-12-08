@@ -1,0 +1,29 @@
+[
+  {
+    "timestamp": "2026-07-28T12:15:22",
+    "subject": "Your Replacemant Regading",
+    "sender": "amaz0n@support.in",
+    "prediction": "Phishing",
+    "probability": 62.05,
+    "risk_score": 0,
+    "risk_level": "Low"
+  },
+  {
+    "timestamp": "2026-07-28T12:15:19",
+    "subject": "Your Replacemant Regading",
+    "sender": "amaz0n@support.in",
+    "prediction": "Phishing",
+    "probability": 62.05,
+    "risk_score": 0,
+    "risk_level": "Low"
+  },
+  {
+    "timestamp": "2026-07-28T12:13:27",
+    "subject": "Your Replacemant Regading",
+    "sender": "amaz0n@support.in",
+    "prediction": "Phishing",
+    "probability": 62.05,
+    "risk_score": 0,
+    "risk_level": "Low"
+  }
+]
